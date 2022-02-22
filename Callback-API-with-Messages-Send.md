@@ -2,7 +2,7 @@
 
 Задача: отслеживать все комменты к постам в вашей группе
 
-Пример скрипта: comments.php
+Пример скрипта: callback_api_with_messages_send.php
 
 Порядок действий:
 1. Проделайте все действия из [Callback-API](Callback-API)
